@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:02:55.807Z",
+ "updated": "2026-12-23T10:27:47.695Z",
  "items": [
   {
    "id": "ocds-h6vhtk-07c977",
@@ -7,13 +7,22 @@
    "buyer": "Twyford C of E Academies Trust",
    "title": "Building Cleaning contract for Twyford church of England Academies Trust",
    "town": "Acton",
+   "postcode": "W3 9PP",
    "regions": [],
    "value": 1080000,
    "vat": true,
    "closes": "2026-12-28T12:00:00Z",
    "first": null,
    "questions": "2026-12-23T12:00:00Z",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Classrooms_of_Twyford_Church_of_England_High_School%2C_Acton_-_geograph.org.uk_-_251614.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Classrooms_of_Twyford_Church_of_England_High_School,_Acton_-_geograph.org.uk_-_251614.jpg",
+    "title": "Classrooms of Twyford Church of England High School, Acton",
+    "by": "David Hawgood",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07c460",
@@ -21,6 +30,7 @@
    "buyer": "St Edward's School (RM&C)",
    "title": "St Edward's RC/CofE School Cleaning Tender",
    "town": "Poole",
+   "postcode": "BH15 3HY",
    "regions": [
     "South West"
    ],
@@ -29,7 +39,15 @@
    "closes": "2027-01-04T13:00:00+00:00",
    "first": "2027-01-04T13:00:00+00:00",
    "questions": "2027-01-04T13:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Temple_Park_seen_from_St_Edward%27s_school_-_geograph.org.uk_-_738689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_Park_seen_from_St_Edward%27s_school_-_geograph.org.uk_-_738689.jpg",
+    "title": "Temple Park seen from St Edward's school",
+    "by": "Peter Facey",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07bb1e",
@@ -37,6 +55,7 @@
    "buyer": "NORTHERN STAR ACADEMIES TRUST",
    "title": "Invitation to Tender for the Cleaning Services Contract at Northern Star Academies Trust",
    "town": "Skipton",
+   "postcode": "BD23 1QN",
    "regions": [
     "Yorkshire and the Humber"
    ],
@@ -45,7 +64,15 @@
    "closes": "2027-01-04T15:00:00Z",
    "first": null,
    "questions": null,
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ermysted%27s_Grammar_School_-_geograph.org.uk_-_2296058.jpg/960px-Ermysted%27s_Grammar_School_-_geograph.org.uk_-_2296058.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ermysted%27s_Grammar_School_-_geograph.org.uk_-_2296058.jpg",
+    "title": "Ermysted's Grammar School",
+    "by": "JD554",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07d2a8",
@@ -53,6 +80,7 @@
    "buyer": "Burhill Primary School (RM&C)",
    "title": "Burhill Primary School Cleaning Tender",
    "town": "Hersham",
+   "postcode": "KT12 4HQ",
    "regions": [
     "South East"
    ],
@@ -61,7 +89,15 @@
    "closes": "2027-01-05T13:00:00+00:00",
    "first": "2027-01-05T13:00:00+00:00",
    "questions": "2027-01-05T13:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Queens_Road_Hersham_-_geograph.org.uk_-_2161832.jpg/960px-Queens_Road_Hersham_-_geograph.org.uk_-_2161832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Queens_Road_Hersham_-_geograph.org.uk_-_2161832.jpg",
+    "title": "Queens Road Hersham",
+    "by": "David Howard",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07d11d",
@@ -69,6 +105,7 @@
    "buyer": "Yavneh College (RM&C)",
    "title": "Yavneh College Cleaning Tender",
    "town": "Borehamwood",
+   "postcode": "WD6 1HL",
    "regions": [
     "East of England"
    ],
@@ -77,7 +114,15 @@
    "closes": "2027-01-06T13:00:00+00:00",
    "first": "2027-01-06T13:00:00+00:00",
    "questions": "2027-01-06T13:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Grosvenor_Road%2C_Borehamwood_-_geograph.org.uk_-_1184218.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Grosvenor_Road,_Borehamwood_-_geograph.org.uk_-_1184218.jpg",
+    "title": "Grosvenor Road, Borehamwood",
+    "by": "Stacey Harris",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07ca40",
@@ -85,6 +130,7 @@
    "buyer": "Corpus Christi Catholic High School",
    "title": "Corpus Christi Catholic High School ~ Cleaning Tender",
    "town": "Lisvane",
+   "postcode": "CF23 6XL",
    "regions": [
     "Wales"
    ],
@@ -93,7 +139,15 @@
    "closes": "2027-01-08T12:00:00+00:00",
    "first": null,
    "questions": "2027-01-08T12:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Corpus_Christi_High_School_-_geograph.org.uk_-_5661804.jpg/960px-Corpus_Christi_High_School_-_geograph.org.uk_-_5661804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Corpus_Christi_High_School_-_geograph.org.uk_-_5661804.jpg",
+    "title": "Corpus Christi High School",
+    "by": "Alan Hughes",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07c8c2",
@@ -101,6 +155,7 @@
    "buyer": "South Lincolnshire Academies Trust",
    "title": "South Lincolnshire Academies Trust ~ Cleaning Tender",
    "town": "Bourne",
+   "postcode": "PE10 9DT",
    "regions": [
     "East Midlands"
    ],
@@ -109,7 +164,15 @@
    "closes": "2027-01-08T12:00:00+00:00",
    "first": null,
    "questions": "2027-01-08T12:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Council_houses_in_Harrington_Street%2C_Bourne%2C_Lincolnshire_-_geograph.org.uk_-_4358978.jpg/960px-Council_houses_in_Harrington_Street%2C_Bourne%2C_Lincolnshire_-_geograph.org.uk_-_4358978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Council_houses_in_Harrington_Street,_Bourne,_Lincolnshire_-_geograph.org.uk_-_4358978.jpg",
+    "title": "Council houses in Harrington Street, Bourne, Lincolnshire",
+    "by": "Rex Needle",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-077ba3",
@@ -117,6 +180,7 @@
    "buyer": "Lady Margaret, Sacred Heart and William Morris Sixth Form",
    "title": "Lady Margaret School Sacred Heart High School William Morris Sixth Form ~ Cleaning Tender",
    "town": "London",
+   "postcode": "SW6 4UN",
    "regions": [
     "London"
    ],
@@ -125,7 +189,15 @@
    "closes": "2027-01-08T12:00:00+00:00",
    "first": null,
    "questions": "2026-10-23T12:00:00+01:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Parsons_Green_Underground_Station_-_geograph.org.uk_-_732419.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Parsons_Green_Underground_Station_-_geograph.org.uk_-_732419.jpg",
+    "title": "Parsons Green Underground Station",
+    "by": "Stacey Harris",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07c1c8",
@@ -133,6 +205,7 @@
    "buyer": "Swanage Town Council",
    "title": "Public Conveniences Cleaning and Securing Services Contract",
    "town": "Swanage",
+   "postcode": "BH19 2NZ",
    "regions": [
     "South West"
    ],
@@ -141,7 +214,15 @@
    "closes": "2027-01-08T12:00:00Z",
    "first": null,
    "questions": "2026-12-23T23:59:00Z",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Swanage_-_geograph.org.uk_-_6609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Swanage_-_geograph.org.uk_-_6609.jpg",
+    "title": "Swanage",
+    "by": "Richard Webb",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07c867",
@@ -149,6 +230,7 @@
    "buyer": "Raddlebarn Primary School",
    "title": "Raddlebarn Primary Cleaning Tender",
    "town": "Birmingham",
+   "postcode": "B297TD",
    "regions": [
     "West Midlands"
    ],
@@ -157,7 +239,15 @@
    "closes": "2027-01-08T13:00:00+00:00",
    "first": "2027-01-08T13:00:00+00:00",
    "questions": null,
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Raddlebarn_Primary_School_and_Nursery_-_geograph.org.uk_-_7251636.jpg/960px-Raddlebarn_Primary_School_and_Nursery_-_geograph.org.uk_-_7251636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Raddlebarn_Primary_School_and_Nursery_-_geograph.org.uk_-_7251636.jpg",
+    "title": "Raddlebarn Primary School and Nursery",
+    "by": "David Martin",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07bfe1",
@@ -165,6 +255,7 @@
    "buyer": "Wellington Primary School",
    "title": "THEP Schools Collective Cleaning Tender",
    "town": "Bow",
+   "postcode": "E3 4NE",
    "regions": [
     "London"
    ],
@@ -173,7 +264,15 @@
    "closes": "2027-01-08T13:00:00+00:00",
    "first": "2027-01-08T13:00:00+00:00",
    "questions": "2027-01-08T13:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/London_Borough_of_Tower_Hamlets_-_Poplar_Chest_Clinic_1_Wellington_Way_-_20230330154433.jpg/960px-London_Borough_of_Tower_Hamlets_-_Poplar_Chest_Clinic_1_Wellington_Way_-_20230330154433.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:London_Borough_of_Tower_Hamlets_-_Poplar_Chest_Clinic_1_Wellington_Way_-_20230330154433.jpg",
+    "title": "London Borough of Tower Hamlets - Poplar Chest Clinic 1 Wellington Way - 20230330154433",
+    "by": "Hjamesberglen",
+    "lic": "CC BY-SA 4.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-06dd87",
@@ -181,6 +280,7 @@
    "buyer": "Greenhead College",
    "title": "Invitation to Tender for the Management of the Cleaning Services at Greenhead College",
    "town": "HUDDERSFIELD",
+   "postcode": "HD1 4ES",
    "regions": [
     "Yorkshire and the Humber"
    ],
@@ -189,7 +289,15 @@
    "closes": "2027-01-11T10:00:00Z",
    "first": null,
    "questions": null,
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Main_entrance_of_Greenhead_College.jpg/960px-Main_entrance_of_Greenhead_College.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Greenhead_College.jpg",
+    "title": "Main entrance of Greenhead College",
+    "by": "AtheWeatherman",
+    "lic": "Public domain",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07cc75",
@@ -197,13 +305,22 @@
    "buyer": "The Challenge Academy Trust",
    "title": "The Challenge Academy Trust - Building Cleaning Services",
    "town": "Warrington",
+   "postcode": "WA4 6RD",
    "regions": [],
    "value": 5040000,
    "vat": true,
    "closes": "2027-01-15T10:00:00Z",
    "first": null,
    "questions": "2027-01-08T12:00:00Z",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/202223EPCRChallengeCupToulonBenetton_01.jpg/960px-202223EPCRChallengeCupToulonBenetton_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:202223EPCRChallengeCupToulonBenetton_01.jpg",
+    "title": "202223EPCRChallengeCupToulonBenetton 01",
+    "by": "Stefano Delfrate",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07d311",
@@ -211,13 +328,22 @@
    "buyer": "Wealden District Council",
    "title": "WDC JB Office, Crematorium and Public Convenience Cleaning (ESPH810 LM)",
    "town": "Hailsham",
+   "postcode": "BN27 2AX",
    "regions": [],
    "value": 720000,
    "vat": true,
    "closes": "2027-01-15T12:00:00+00:00",
    "first": null,
    "questions": "2027-01-04T23:59:59+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Wealden_District_Council_building_-_geograph.org.uk_-_1384086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Wealden_District_Council_building_-_geograph.org.uk_-_1384086.jpg",
+    "title": "Wealden District Council building",
+    "by": "Terry Head",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07d2b5",
@@ -225,13 +351,22 @@
    "buyer": "Historic England",
    "title": "ITT - Cleaning Services at Historic England, London office - UID 387 - Open advertised",
    "town": "Swindon",
+   "postcode": "SN22EH",
    "regions": [],
    "value": 187200,
    "vat": true,
    "closes": "2027-01-15T12:00:00+00:00",
    "first": null,
    "questions": "2027-01-12T12:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Celebrating_The_Broad_Gauge_-_geograph.org.uk_-_412710.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Celebrating_The_Broad_Gauge_-_geograph.org.uk_-_412710.jpg",
+    "title": "Celebrating The Broad Gauge",
+    "by": "mfjordan",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07d20d",
@@ -239,6 +374,7 @@
    "buyer": "Ashfield District Council",
    "title": "Communal Cleaning",
    "town": "Kirkby in Ashfield",
+   "postcode": "NG17 8DA",
    "regions": [
     "East Midlands"
    ],
@@ -247,7 +383,15 @@
    "closes": "2027-01-15T12:00:00Z",
    "first": null,
    "questions": "2027-01-08T23:59:00Z",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kirkby-in-Ashfield_-_Upper_Portland_Sidings_Signal_Box_-_geograph.org.uk_-_1278457.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirkby-in-Ashfield_-_Upper_Portland_Sidings_Signal_Box_-_geograph.org.uk_-_1278457.jpg",
+    "title": "Kirkby-in-Ashfield - Upper Portland Sidings Signal Box",
+    "by": "Dave Bevis",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07cbb7",
@@ -255,6 +399,7 @@
    "buyer": "North Northamptonshire Council",
    "title": "North Northamptonshire Council Cleaning & Clearance Contract to Void Council Dwellings",
    "town": "Corby",
+   "postcode": "NN17 1QG",
    "regions": [
     "East Midlands"
    ],
@@ -263,7 +408,15 @@
    "closes": "2027-01-15T12:00:00Z",
    "first": null,
    "questions": "2027-01-15T12:00:00Z",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Council_offices%2C_Corby_Town_Centre_-_geograph.org.uk_-_323576.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Council_offices,_Corby_Town_Centre_-_geograph.org.uk_-_323576.jpg",
+    "title": "Council offices, Corby Town Centre",
+    "by": "Tim Heaton",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07d440",
@@ -271,13 +424,22 @@
    "buyer": "Bedford Borough Council",
    "title": "Gypsy & Traveller Site Waste Removal and Cleaning",
    "town": "Bedford",
+   "postcode": "MK42 9AP",
    "regions": [],
    "value": 240000,
    "vat": true,
    "closes": "2027-01-16T12:00:00+00:00",
    "first": null,
    "questions": null,
-   "sme": false
+   "sme": false,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BedfordCollegeEntrance.JPG/960px-BedfordCollegeEntrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:BedfordCollegeEntrance.JPG",
+    "title": "BedfordCollegeEntrance",
+    "by": "Simon Speed",
+    "lic": "Public domain",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07d5c7",
@@ -285,6 +447,7 @@
    "buyer": "The Latymer School",
    "title": "The Latymer School - Cleaning Services",
    "town": "Edmonton",
+   "postcode": "N9 9TN",
    "regions": [
     "London"
    ],
@@ -293,7 +456,15 @@
    "closes": "2027-01-18T12:00:00+00:00",
    "first": null,
    "questions": null,
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Ysgol_Centre%2C_The_Latymer_School_%28London%2C_2005%29.jpg/960px-Ysgol_Centre%2C_The_Latymer_School_%28London%2C_2005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ysgol_Centre,_The_Latymer_School_(London,_2005).jpg",
+    "title": "Ysgol Centre, The Latymer School (London, 2005)",
+    "by": "Minglex at English Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07d7dc",
@@ -301,6 +472,7 @@
    "buyer": "Russet House School",
    "title": "Russet House School",
    "town": "Middlesex",
+   "postcode": "EN1 4JA",
    "regions": [
     "London"
    ],
@@ -309,7 +481,15 @@
    "closes": "2027-01-20T12:00:00+00:00",
    "first": null,
    "questions": null,
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Charles_Babbage_House%2C_Carterhatch_Lane_-_Melling_Drive%2C_EN1_-_geograph.org.uk_-_4942990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Charles_Babbage_House,_Carterhatch_Lane_-_Melling_Drive,_EN1_-_geograph.org.uk_-_4942990.jpg",
+    "title": "Charles Babbage House, Carterhatch Lane - Melling Drive, EN1",
+    "by": "Mike Quinn",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07cda4",
@@ -317,6 +497,7 @@
    "buyer": "ROMERO CATHOLIC ACADEMY TRUST",
    "title": "Romero Catholic Trust Cleaning Framework",
    "town": "Padiham, Burnely",
+   "postcode": "BB127NG",
    "regions": [
     "North West"
    ],
@@ -325,7 +506,15 @@
    "closes": "2027-01-22T12:00:00+00:00",
    "first": null,
    "questions": null,
-   "sme": false
+   "sme": false,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Workhouse_Farm%2C_Altham_-_geograph.org.uk_-_1803983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Workhouse_Farm,_Altham_-_geograph.org.uk_-_1803983.jpg",
+    "title": "Workhouse Farm, Altham",
+    "by": "Alexander P Kapp",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07d1db",
@@ -333,6 +522,7 @@
    "buyer": "Partnership Learning Trust",
    "title": "Partnership Learning Trust ~ Cleaning Tender",
    "town": "Dagenham",
+   "postcode": "RM9 5QS",
    "regions": [
     "London"
    ],
@@ -341,7 +531,8 @@
    "closes": "2027-01-22T12:00:00+00:00",
    "first": null,
    "questions": "2027-01-22T12:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": null
   },
   {
    "id": "ocds-h6vhtk-07cb47",
@@ -349,6 +540,7 @@
    "buyer": "Cambridge Regional College",
    "title": "Provision of Cleaning Services - Cambridge Regional College",
    "town": "Cambridge",
+   "postcode": "CB4 2QT",
    "regions": [
     "East of England"
    ],
@@ -357,7 +549,15 @@
    "closes": "2027-01-22T12:00:00+00:00",
    "first": null,
    "questions": null,
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Car_park_and_buildings_within_Cambridge_Regional_College_-_geograph.org.uk_-_3449688.jpg/960px-Car_park_and_buildings_within_Cambridge_Regional_College_-_geograph.org.uk_-_3449688.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Car_park_and_buildings_within_Cambridge_Regional_College_-_geograph.org.uk_-_3449688.jpg",
+    "title": "Car park and buildings within Cambridge Regional College",
+    "by": "Helen Steed",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07d35f",
@@ -365,13 +565,22 @@
    "buyer": "The Co-operative Academy of Manchester",
    "title": "Co-op Academies Trust - Cleaning tender for 4 schools",
    "town": "Manchester",
+   "postcode": "M60 0AG",
    "regions": [],
    "value": 1080000,
    "vat": true,
    "closes": "2027-01-25T12:00:00Z",
    "first": null,
    "questions": "2027-01-18T12:00:00Z",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Victoria_station%2C_Manchester_-_geograph.org.uk_-_676364.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Victoria_station,_Manchester_-_geograph.org.uk_-_676364.jpg",
+    "title": "Victoria station, Manchester",
+    "by": "Dr Neil Clifton",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07d506",
@@ -379,6 +588,7 @@
    "buyer": "ST PETER'S CATHOLIC VOLUNTARY ACADEMY TRUST",
    "title": "St Peter's Catholic Voluntary Academy Trust - Cleaning Services",
    "town": "Bournemouth",
+   "postcode": "BH6 4AH",
    "regions": [
     "South West"
    ],
@@ -387,7 +597,15 @@
    "closes": "2027-01-28T17:00:00+00:00",
    "first": "2027-01-28T17:00:00+00:00",
    "questions": "2027-01-07T17:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Southbourne%2C_St._Peter%27s_Catholic_Comprehensive_School_-_geograph.org.uk_-_952921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Southbourne,_St._Peter%27s_Catholic_Comprehensive_School_-_geograph.org.uk_-_952921.jpg",
+    "title": "Southbourne, St. Peter's Catholic Comprehensive School",
+    "by": "Chris Downer",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07d619",
@@ -395,6 +613,7 @@
    "buyer": "Council of the Isles of Scilly",
    "title": "Corporate Properties Cleaning",
    "town": "Hugh Town",
+   "postcode": "TR210JD",
    "regions": [
     "South West"
    ],
@@ -403,7 +622,15 @@
    "closes": "2027-02-22T16:00:00Z",
    "first": null,
    "questions": "2027-01-28T23:59:59Z",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hugh_Street%2C_Hugh_Town%2C_Isles_of_Scilly_-_geograph.org.uk_-_5823635.jpg/960px-Hugh_Street%2C_Hugh_Town%2C_Isles_of_Scilly_-_geograph.org.uk_-_5823635.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hugh_Street,_Hugh_Town,_Isles_of_Scilly_-_geograph.org.uk_-_5823635.jpg",
+    "title": "Hugh Street, Hugh Town, Isles of Scilly",
+    "by": "Ian S",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-0788c7",
@@ -411,6 +638,7 @@
    "buyer": "Cotham School",
    "title": "Cotham School ~ Cleaning Tender",
    "town": "Bristol",
+   "postcode": "BS6 6DT",
    "regions": [
     "South West"
    ],
@@ -419,7 +647,15 @@
    "closes": "2027-02-26T12:00:00+00:00",
    "first": null,
    "questions": "2026-12-11T12:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cotham_School_%28geograph_2818702%29.jpg/960px-Cotham_School_%28geograph_2818702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Cotham_School_(geograph_2818702).jpg",
+    "title": "Cotham School (geograph 2818702)",
+    "by": "Virginia Knight",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07858e",
@@ -427,6 +663,7 @@
    "buyer": "Loriners MAT (Park Hall Infant & Junior Schools)",
    "title": "Loriners MAT (Park Hall Infant & Junior Schools) ~ Cleaning Tender",
    "town": "Walsall",
+   "postcode": "WS5 3HF",
    "regions": [
     "West Midlands"
    ],
@@ -435,7 +672,15 @@
    "closes": "2027-03-05T12:00:00+00:00",
    "first": null,
    "questions": "2026-12-11T12:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Greenslade_Road_-_geograph.org.uk_-_544730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Greenslade_Road_-_geograph.org.uk_-_544730.jpg",
+    "title": "Greenslade Road",
+    "by": "John Chorley",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-06f915",
@@ -443,6 +688,7 @@
    "buyer": "The Priory Federation of Academies Trust",
    "title": "The Priory Federation of Academies Trust ~ Cleaning Tender",
    "town": "Lincolnshire",
+   "postcode": "LN5 8RE",
    "regions": [
     "East Midlands"
    ],
@@ -451,7 +697,15 @@
    "closes": "2027-03-05T12:00:00+00:00",
    "first": null,
    "questions": "2026-11-13T12:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_Priory_Academy_%28Lincoln_School_of_Science_and_Technology%29_-_geograph.org.uk_-_6664287.jpg/960px-The_Priory_Academy_%28Lincoln_School_of_Science_and_Technology%29_-_geograph.org.uk_-_6664287.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Priory_Academy_(Lincoln_School_of_Science_and_Technology)_-_geograph.org.uk_-_6664287.jpg",
+    "title": "The Priory Academy (Lincoln School of Science and Technology)",
+    "by": "Oliver Mills",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07bad7",
@@ -459,6 +713,7 @@
    "buyer": "Godalming College",
    "title": "Godalming College ~ Cleaning Tender",
    "town": "Godalming",
+   "postcode": "GU7 1RS",
    "regions": [
     "South East"
    ],
@@ -467,7 +722,15 @@
    "closes": "2027-04-02T12:00:00+01:00",
    "first": null,
    "questions": "2027-01-08T12:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Godalming_College_-_geograph.org.uk_-_1976990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Godalming_College_-_geograph.org.uk_-_1976990.jpg",
+    "title": "Godalming College",
+    "by": "Ian Taylor",
+    "lic": "CC BY-SA 2.0",
+    "near": false
+   }
   },
   {
    "id": "ocds-h6vhtk-07c9fa",
@@ -475,6 +738,7 @@
    "buyer": "Reach South Academy Trust",
    "title": "Reach South Academy Trust ~ Cleaning Tender",
    "town": "Wiltshire",
+   "postcode": "SN11 0DS",
    "regions": [
     "South West"
    ],
@@ -483,7 +747,15 @@
    "closes": "2027-04-30T12:00:00+01:00",
    "first": null,
    "questions": "2027-01-15T12:00:00+00:00",
-   "sme": true
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Chilvester_Hill_House%2C_Calne_-_geograph.org.uk_-_286205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Chilvester_Hill_House,_Calne_-_geograph.org.uk_-_286205.jpg",
+    "title": "Chilvester Hill House, Calne",
+    "by": "Chris Henley",
+    "lic": "CC BY-SA 2.0",
+    "near": true
+   }
   }
  ]
 }
