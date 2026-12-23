@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:27:47.695Z",
+ "updated": "2026-12-23T10:35:27.680Z",
  "items": [
   {
    "id": "ocds-h6vhtk-07c977",
@@ -268,7 +268,7 @@
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/London_Borough_of_Tower_Hamlets_-_Poplar_Chest_Clinic_1_Wellington_Way_-_20230330154433.jpg/960px-London_Borough_of_Tower_Hamlets_-_Poplar_Chest_Clinic_1_Wellington_Way_-_20230330154433.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page": "https://commons.wikimedia.org/wiki/File:London_Borough_of_Tower_Hamlets_-_Poplar_Chest_Clinic_1_Wellington_Way_-_20230330154433.jpg",
-    "title": "London Borough of Tower Hamlets - Poplar Chest Clinic 1 Wellington Way - 20230330154433",
+    "title": "Wellington Way, Bow",
     "by": "Hjamesberglen",
     "lic": "CC BY-SA 4.0",
     "near": true
@@ -313,14 +313,7 @@
    "first": null,
    "questions": "2027-01-08T12:00:00Z",
    "sme": true,
-   "photo": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/202223EPCRChallengeCupToulonBenetton_01.jpg/960px-202223EPCRChallengeCupToulonBenetton_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:202223EPCRChallengeCupToulonBenetton_01.jpg",
-    "title": "202223EPCRChallengeCupToulonBenetton 01",
-    "by": "Stefano Delfrate",
-    "lic": "CC BY-SA 2.0",
-    "near": false
-   }
+   "photo": null
   },
   {
    "id": "ocds-h6vhtk-07d311",
@@ -359,14 +352,7 @@
    "first": null,
    "questions": "2027-01-12T12:00:00+00:00",
    "sme": true,
-   "photo": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Celebrating_The_Broad_Gauge_-_geograph.org.uk_-_412710.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Celebrating_The_Broad_Gauge_-_geograph.org.uk_-_412710.jpg",
-    "title": "Celebrating The Broad Gauge",
-    "by": "mfjordan",
-    "lic": "CC BY-SA 2.0",
-    "near": true
-   }
+   "photo": null
   },
   {
    "id": "ocds-h6vhtk-07d20d",
@@ -385,10 +371,10 @@
    "questions": "2027-01-08T23:59:00Z",
    "sme": true,
    "photo": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kirkby-in-Ashfield_-_Upper_Portland_Sidings_Signal_Box_-_geograph.org.uk_-_1278457.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Kirkby-in-Ashfield_-_Upper_Portland_Sidings_Signal_Box_-_geograph.org.uk_-_1278457.jpg",
-    "title": "Kirkby-in-Ashfield - Upper Portland Sidings Signal Box",
-    "by": "Dave Bevis",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Council_offices%2C_Kirkby_in_Ashfield_-_geograph.org.uk_-_4028823.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Council_offices,_Kirkby_in_Ashfield_-_geograph.org.uk_-_4028823.jpg",
+    "title": "Council offices, Kirkby in Ashfield",
+    "by": "JThomas",
     "lic": "CC BY-SA 2.0",
     "near": false
    }
@@ -410,12 +396,12 @@
    "questions": "2027-01-15T12:00:00Z",
    "sme": true,
    "photo": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Council_offices%2C_Corby_Town_Centre_-_geograph.org.uk_-_323576.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Council_offices,_Corby_Town_Centre_-_geograph.org.uk_-_323576.jpg",
-    "title": "Council offices, Corby Town Centre",
-    "by": "Tim Heaton",
-    "lic": "CC BY-SA 2.0",
-    "near": true
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Corby_Cube.jpg/960px-Corby_Cube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Corby_Cube.jpg",
+    "title": "The Corby Cube, the council’s address",
+    "by": "Cj1340",
+    "lic": "CC BY-SA 3.0",
+    "near": false
    }
   },
   {
@@ -435,10 +421,10 @@
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BedfordCollegeEntrance.JPG/960px-BedfordCollegeEntrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page": "https://commons.wikimedia.org/wiki/File:BedfordCollegeEntrance.JPG",
-    "title": "BedfordCollegeEntrance",
+    "title": "Bedford College entrance",
     "by": "Simon Speed",
     "lic": "Public domain",
-    "near": false
+    "near": true
    }
   },
   {
@@ -532,7 +518,14 @@
    "first": null,
    "questions": "2027-01-22T12:00:00+00:00",
    "sme": true,
-   "photo": null
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/King_George_%26_Queen_Mary_-_20_Bushgrove_Road_Dagenham_RM8_3SJ.jpg/960px-King_George_%26_Queen_Mary_-_20_Bushgrove_Road_Dagenham_RM8_3SJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:King_George_%26_Queen_Mary_-_20_Bushgrove_Road_Dagenham_RM8_3SJ.jpg",
+    "title": "King George & Queen Mary - 20 Bushgrove Road Dagenham RM8 3SJ",
+    "by": "Spudgun67",
+    "lic": "CC BY-SA 4.0",
+    "near": true
+   }
   },
   {
    "id": "ocds-h6vhtk-07cb47",
@@ -574,12 +567,12 @@
    "questions": "2027-01-18T12:00:00Z",
    "sme": true,
    "photo": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Victoria_station%2C_Manchester_-_geograph.org.uk_-_676364.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Victoria_station,_Manchester_-_geograph.org.uk_-_676364.jpg",
-    "title": "Victoria station, Manchester",
-    "by": "Dr Neil Clifton",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Co-Op_Academy_Priesthorpe%2C_Farsley_-_geograph.org.uk_-_6978477.jpg/960px-Co-Op_Academy_Priesthorpe%2C_Farsley_-_geograph.org.uk_-_6978477.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Co-Op_Academy_Priesthorpe,_Farsley_-_geograph.org.uk_-_6978477.jpg",
+    "title": "Co-op Academy Priesthorpe, one of the four schools",
+    "by": "David Goodall",
     "lic": "CC BY-SA 2.0",
-    "near": true
+    "near": false
    }
   },
   {
@@ -651,7 +644,7 @@
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cotham_School_%28geograph_2818702%29.jpg/960px-Cotham_School_%28geograph_2818702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page": "https://commons.wikimedia.org/wiki/File:Cotham_School_(geograph_2818702).jpg",
-    "title": "Cotham School (geograph 2818702)",
+    "title": "Cotham School",
     "by": "Virginia Knight",
     "lic": "CC BY-SA 2.0",
     "near": false
@@ -674,10 +667,10 @@
    "questions": "2026-12-11T12:00:00+00:00",
    "sme": true,
    "photo": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Greenslade_Road_-_geograph.org.uk_-_544730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Greenslade_Road_-_geograph.org.uk_-_544730.jpg",
-    "title": "Greenslade Road",
-    "by": "John Chorley",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Walsall_-_Park_Hall_Road_at_Springvale_Avenue_-_geograph.org.uk_-_1853708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Walsall_-_Park_Hall_Road_at_Springvale_Avenue_-_geograph.org.uk_-_1853708.jpg",
+    "title": "Park Hall Road, Walsall",
+    "by": "Peter Whatley",
     "lic": "CC BY-SA 2.0",
     "near": true
    }
@@ -701,10 +694,10 @@
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_Priory_Academy_%28Lincoln_School_of_Science_and_Technology%29_-_geograph.org.uk_-_6664287.jpg/960px-The_Priory_Academy_%28Lincoln_School_of_Science_and_Technology%29_-_geograph.org.uk_-_6664287.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page": "https://commons.wikimedia.org/wiki/File:The_Priory_Academy_(Lincoln_School_of_Science_and_Technology)_-_geograph.org.uk_-_6664287.jpg",
-    "title": "The Priory Academy (Lincoln School of Science and Technology)",
+    "title": "The Priory Academy, Lincoln",
     "by": "Oliver Mills",
     "lic": "CC BY-SA 2.0",
-    "near": true
+    "near": false
    }
   },
   {
