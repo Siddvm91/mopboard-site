@@ -1,0 +1,489 @@
+{
+ "updated": "2026-12-23T10:02:55.807Z",
+ "items": [
+  {
+   "id": "ocds-h6vhtk-07c977",
+   "notice": "114304-2026",
+   "buyer": "Twyford C of E Academies Trust",
+   "title": "Building Cleaning contract for Twyford church of England Academies Trust",
+   "town": "Acton",
+   "regions": [],
+   "value": 1080000,
+   "vat": true,
+   "closes": "2026-12-28T12:00:00Z",
+   "first": null,
+   "questions": "2026-12-23T12:00:00Z",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07c460",
+   "notice": "111995-2026",
+   "buyer": "St Edward's School (RM&C)",
+   "title": "St Edward's RC/CofE School Cleaning Tender",
+   "town": "Poole",
+   "regions": [
+    "South West"
+   ],
+   "value": null,
+   "vat": false,
+   "closes": "2027-01-04T13:00:00+00:00",
+   "first": "2027-01-04T13:00:00+00:00",
+   "questions": "2027-01-04T13:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07bb1e",
+   "notice": "112487-2026",
+   "buyer": "NORTHERN STAR ACADEMIES TRUST",
+   "title": "Invitation to Tender for the Cleaning Services Contract at Northern Star Academies Trust",
+   "town": "Skipton",
+   "regions": [
+    "Yorkshire and the Humber"
+   ],
+   "value": 6000000,
+   "vat": true,
+   "closes": "2027-01-04T15:00:00Z",
+   "first": null,
+   "questions": null,
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07d2a8",
+   "notice": "118562-2026",
+   "buyer": "Burhill Primary School (RM&C)",
+   "title": "Burhill Primary School Cleaning Tender",
+   "town": "Hersham",
+   "regions": [
+    "South East"
+   ],
+   "value": 240000,
+   "vat": true,
+   "closes": "2027-01-05T13:00:00+00:00",
+   "first": "2027-01-05T13:00:00+00:00",
+   "questions": "2027-01-05T13:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07d11d",
+   "notice": "117876-2026",
+   "buyer": "Yavneh College (RM&C)",
+   "title": "Yavneh College Cleaning Tender",
+   "town": "Borehamwood",
+   "regions": [
+    "East of England"
+   ],
+   "value": null,
+   "vat": false,
+   "closes": "2027-01-06T13:00:00+00:00",
+   "first": "2027-01-06T13:00:00+00:00",
+   "questions": "2027-01-06T13:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07ca40",
+   "notice": "114682-2026",
+   "buyer": "Corpus Christi Catholic High School",
+   "title": "Corpus Christi Catholic High School ~ Cleaning Tender",
+   "town": "Lisvane",
+   "regions": [
+    "Wales"
+   ],
+   "value": 950000,
+   "vat": true,
+   "closes": "2027-01-08T12:00:00+00:00",
+   "first": null,
+   "questions": "2027-01-08T12:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07c8c2",
+   "notice": "114008-2026",
+   "buyer": "South Lincolnshire Academies Trust",
+   "title": "South Lincolnshire Academies Trust ~ Cleaning Tender",
+   "town": "Bourne",
+   "regions": [
+    "East Midlands"
+   ],
+   "value": 3863070,
+   "vat": true,
+   "closes": "2027-01-08T12:00:00+00:00",
+   "first": null,
+   "questions": "2027-01-08T12:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-077ba3",
+   "notice": "091488-2026",
+   "buyer": "Lady Margaret, Sacred Heart and William Morris Sixth Form",
+   "title": "Lady Margaret School Sacred Heart High School William Morris Sixth Form ~ Cleaning Tender",
+   "town": "London",
+   "regions": [
+    "London"
+   ],
+   "value": 2390000,
+   "vat": true,
+   "closes": "2027-01-08T12:00:00+00:00",
+   "first": null,
+   "questions": "2026-10-23T12:00:00+01:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07c1c8",
+   "notice": "120620-2026",
+   "buyer": "Swanage Town Council",
+   "title": "Public Conveniences Cleaning and Securing Services Contract",
+   "town": "Swanage",
+   "regions": [
+    "South West"
+   ],
+   "value": 570000,
+   "vat": true,
+   "closes": "2027-01-08T12:00:00Z",
+   "first": null,
+   "questions": "2026-12-23T23:59:00Z",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07c867",
+   "notice": "113850-2026",
+   "buyer": "Raddlebarn Primary School",
+   "title": "Raddlebarn Primary Cleaning Tender",
+   "town": "Birmingham",
+   "regions": [
+    "West Midlands"
+   ],
+   "value": 330000,
+   "vat": true,
+   "closes": "2027-01-08T13:00:00+00:00",
+   "first": "2027-01-08T13:00:00+00:00",
+   "questions": null,
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07bfe1",
+   "notice": "109921-2026",
+   "buyer": "Wellington Primary School",
+   "title": "THEP Schools Collective Cleaning Tender",
+   "town": "Bow",
+   "regions": [
+    "London"
+   ],
+   "value": 4646327,
+   "vat": true,
+   "closes": "2027-01-08T13:00:00+00:00",
+   "first": "2027-01-08T13:00:00+00:00",
+   "questions": "2027-01-08T13:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-06dd87",
+   "notice": "105298-2026",
+   "buyer": "Greenhead College",
+   "title": "Invitation to Tender for the Management of the Cleaning Services at Greenhead College",
+   "town": "HUDDERSFIELD",
+   "regions": [
+    "Yorkshire and the Humber"
+   ],
+   "value": null,
+   "vat": false,
+   "closes": "2027-01-11T10:00:00Z",
+   "first": null,
+   "questions": null,
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07cc75",
+   "notice": "115695-2026",
+   "buyer": "The Challenge Academy Trust",
+   "title": "The Challenge Academy Trust - Building Cleaning Services",
+   "town": "Warrington",
+   "regions": [],
+   "value": 5040000,
+   "vat": true,
+   "closes": "2027-01-15T10:00:00Z",
+   "first": null,
+   "questions": "2027-01-08T12:00:00Z",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07d311",
+   "notice": "118750-2026",
+   "buyer": "Wealden District Council",
+   "title": "WDC JB Office, Crematorium and Public Convenience Cleaning (ESPH810 LM)",
+   "town": "Hailsham",
+   "regions": [],
+   "value": 720000,
+   "vat": true,
+   "closes": "2027-01-15T12:00:00+00:00",
+   "first": null,
+   "questions": "2027-01-04T23:59:59+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07d2b5",
+   "notice": "118583-2026",
+   "buyer": "Historic England",
+   "title": "ITT - Cleaning Services at Historic England, London office - UID 387 - Open advertised",
+   "town": "Swindon",
+   "regions": [],
+   "value": 187200,
+   "vat": true,
+   "closes": "2027-01-15T12:00:00+00:00",
+   "first": null,
+   "questions": "2027-01-12T12:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07d20d",
+   "notice": "118482-2026",
+   "buyer": "Ashfield District Council",
+   "title": "Communal Cleaning",
+   "town": "Kirkby in Ashfield",
+   "regions": [
+    "East Midlands"
+   ],
+   "value": 240000,
+   "vat": true,
+   "closes": "2027-01-15T12:00:00Z",
+   "first": null,
+   "questions": "2027-01-08T23:59:00Z",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07cbb7",
+   "notice": "115363-2026",
+   "buyer": "North Northamptonshire Council",
+   "title": "North Northamptonshire Council Cleaning & Clearance Contract to Void Council Dwellings",
+   "town": "Corby",
+   "regions": [
+    "East Midlands"
+   ],
+   "value": 540000,
+   "vat": true,
+   "closes": "2027-01-15T12:00:00Z",
+   "first": null,
+   "questions": "2027-01-15T12:00:00Z",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07d440",
+   "notice": "119261-2026",
+   "buyer": "Bedford Borough Council",
+   "title": "Gypsy & Traveller Site Waste Removal and Cleaning",
+   "town": "Bedford",
+   "regions": [],
+   "value": 240000,
+   "vat": true,
+   "closes": "2027-01-16T12:00:00+00:00",
+   "first": null,
+   "questions": null,
+   "sme": false
+  },
+  {
+   "id": "ocds-h6vhtk-07d5c7",
+   "notice": "119938-2026",
+   "buyer": "The Latymer School",
+   "title": "The Latymer School - Cleaning Services",
+   "town": "Edmonton",
+   "regions": [
+    "London"
+   ],
+   "value": 2200000,
+   "vat": true,
+   "closes": "2027-01-18T12:00:00+00:00",
+   "first": null,
+   "questions": null,
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07d7dc",
+   "notice": "120913-2026",
+   "buyer": "Russet House School",
+   "title": "Russet House School",
+   "town": "Middlesex",
+   "regions": [
+    "London"
+   ],
+   "value": 700000,
+   "vat": true,
+   "closes": "2027-01-20T12:00:00+00:00",
+   "first": null,
+   "questions": null,
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07cda4",
+   "notice": "118599-2026",
+   "buyer": "ROMERO CATHOLIC ACADEMY TRUST",
+   "title": "Romero Catholic Trust Cleaning Framework",
+   "town": "Padiham, Burnely",
+   "regions": [
+    "North West"
+   ],
+   "value": 12000000,
+   "vat": true,
+   "closes": "2027-01-22T12:00:00+00:00",
+   "first": null,
+   "questions": null,
+   "sme": false
+  },
+  {
+   "id": "ocds-h6vhtk-07d1db",
+   "notice": "118202-2026",
+   "buyer": "Partnership Learning Trust",
+   "title": "Partnership Learning Trust ~ Cleaning Tender",
+   "town": "Dagenham",
+   "regions": [
+    "London"
+   ],
+   "value": 2660000,
+   "vat": true,
+   "closes": "2027-01-22T12:00:00+00:00",
+   "first": null,
+   "questions": "2027-01-22T12:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07cb47",
+   "notice": "115148-2026",
+   "buyer": "Cambridge Regional College",
+   "title": "Provision of Cleaning Services - Cambridge Regional College",
+   "town": "Cambridge",
+   "regions": [
+    "East of England"
+   ],
+   "value": 3157879,
+   "vat": true,
+   "closes": "2027-01-22T12:00:00+00:00",
+   "first": null,
+   "questions": null,
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07d35f",
+   "notice": "118870-2026",
+   "buyer": "The Co-operative Academy of Manchester",
+   "title": "Co-op Academies Trust - Cleaning tender for 4 schools",
+   "town": "Manchester",
+   "regions": [],
+   "value": 1080000,
+   "vat": true,
+   "closes": "2027-01-25T12:00:00Z",
+   "first": null,
+   "questions": "2027-01-18T12:00:00Z",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07d506",
+   "notice": "119610-2026",
+   "buyer": "ST PETER'S CATHOLIC VOLUNTARY ACADEMY TRUST",
+   "title": "St Peter's Catholic Voluntary Academy Trust - Cleaning Services",
+   "town": "Bournemouth",
+   "regions": [
+    "South West"
+   ],
+   "value": 1668000,
+   "vat": true,
+   "closes": "2027-01-28T17:00:00+00:00",
+   "first": "2027-01-28T17:00:00+00:00",
+   "questions": "2027-01-07T17:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07d619",
+   "notice": "120101-2026",
+   "buyer": "Council of the Isles of Scilly",
+   "title": "Corporate Properties Cleaning",
+   "town": "Hugh Town",
+   "regions": [
+    "South West"
+   ],
+   "value": 252000,
+   "vat": true,
+   "closes": "2027-02-22T16:00:00Z",
+   "first": null,
+   "questions": "2027-01-28T23:59:59Z",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-0788c7",
+   "notice": "097598-2026",
+   "buyer": "Cotham School",
+   "title": "Cotham School ~ Cleaning Tender",
+   "town": "Bristol",
+   "regions": [
+    "South West"
+   ],
+   "value": 1500000,
+   "vat": true,
+   "closes": "2027-02-26T12:00:00+00:00",
+   "first": null,
+   "questions": "2026-12-11T12:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07858e",
+   "notice": "097630-2026",
+   "buyer": "Loriners MAT (Park Hall Infant & Junior Schools)",
+   "title": "Loriners MAT (Park Hall Infant & Junior Schools) ~ Cleaning Tender",
+   "town": "Walsall",
+   "regions": [
+    "West Midlands"
+   ],
+   "value": 450000,
+   "vat": true,
+   "closes": "2027-03-05T12:00:00+00:00",
+   "first": null,
+   "questions": "2026-12-11T12:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-06f915",
+   "notice": "086846-2026",
+   "buyer": "The Priory Federation of Academies Trust",
+   "title": "The Priory Federation of Academies Trust ~ Cleaning Tender",
+   "town": "Lincolnshire",
+   "regions": [
+    "East Midlands"
+   ],
+   "value": 6000000,
+   "vat": true,
+   "closes": "2027-03-05T12:00:00+00:00",
+   "first": null,
+   "questions": "2026-11-13T12:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07bad7",
+   "notice": "107666-2026",
+   "buyer": "Godalming College",
+   "title": "Godalming College ~ Cleaning Tender",
+   "town": "Godalming",
+   "regions": [
+    "South East"
+   ],
+   "value": 1163250,
+   "vat": true,
+   "closes": "2027-04-02T12:00:00+01:00",
+   "first": null,
+   "questions": "2027-01-08T12:00:00+00:00",
+   "sme": true
+  },
+  {
+   "id": "ocds-h6vhtk-07c9fa",
+   "notice": "114666-2026",
+   "buyer": "Reach South Academy Trust",
+   "title": "Reach South Academy Trust ~ Cleaning Tender",
+   "town": "Wiltshire",
+   "regions": [
+    "South West"
+   ],
+   "value": 6835826,
+   "vat": true,
+   "closes": "2027-04-30T12:00:00+01:00",
+   "first": null,
+   "questions": "2027-01-15T12:00:00+00:00",
+   "sme": true
+  }
+ ]
+}
