@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-28T07:39:09.120Z",
+ "updated": "2026-12-28T13:12:24.062Z",
  "items": [
-  {
-   "id": "ocds-h6vhtk-07c977",
-   "notice": "114304-2026",
-   "buyer": "Twyford C of E Academies Trust",
-   "title": "Building Cleaning contract for Twyford church of England Academies Trust",
-   "town": "Acton",
-   "postcode": "W3 9PP",
-   "regions": [],
-   "value": 1080000,
-   "vat": true,
-   "closes": "2026-12-28T12:00:00Z",
-   "first": null,
-   "questions": "2026-12-23T12:00:00Z",
-   "sme": true,
-   "photo": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Classrooms_of_Twyford_Church_of_England_High_School%2C_Acton_-_geograph.org.uk_-_251614.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Classrooms_of_Twyford_Church_of_England_High_School,_Acton_-_geograph.org.uk_-_251614.jpg",
-    "title": "Classrooms of Twyford Church of England High School, Acton",
-    "by": "David Hawgood",
-    "lic": "CC BY-SA 2.0",
-    "near": false
-   }
-  },
   {
    "id": "ocds-h6vhtk-07c460",
    "notice": "111995-2026",
