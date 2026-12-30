@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:19:05.177Z",
+ "updated": "2026-12-30T13:05:43.139Z",
  "items": [
   {
    "id": "ocds-h6vhtk-07c460",
@@ -273,6 +273,31 @@
     "title": "Main entrance of Greenhead College",
     "by": "AtheWeatherman",
     "lic": "Public domain",
+    "near": false
+   }
+  },
+  {
+   "id": "ocds-h6vhtk-07dbb8",
+   "notice": "122630-2026",
+   "buyer": "AYLESFORD SCHOOL WARWICK",
+   "title": "Aylesford School Cleaning Services Tender",
+   "town": "Warwick",
+   "postcode": "CV34 6XR",
+   "regions": [
+    "West Midlands"
+   ],
+   "value": 1680000,
+   "vat": true,
+   "closes": "2027-01-11T12:00:00Z",
+   "first": "2027-01-11T12:00:00Z",
+   "questions": null,
+   "sme": true,
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Aylesford_School%2C_Warwick_-_geograph.org.uk_-_1462917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Aylesford_School,_Warwick_-_geograph.org.uk_-_1462917.jpg",
+    "title": "Aylesford School, Warwick",
+    "by": "Robin Stott",
+    "lic": "CC BY-SA 2.0",
     "near": false
    }
   },
@@ -650,31 +675,6 @@
     "by": "Peter Whatley",
     "lic": "CC BY-SA 2.0",
     "near": true
-   }
-  },
-  {
-   "id": "ocds-h6vhtk-06f915",
-   "notice": "086846-2026",
-   "buyer": "The Priory Federation of Academies Trust",
-   "title": "The Priory Federation of Academies Trust ~ Cleaning Tender",
-   "town": "Lincolnshire",
-   "postcode": "LN5 8RE",
-   "regions": [
-    "East Midlands"
-   ],
-   "value": 6000000,
-   "vat": true,
-   "closes": "2027-03-05T12:00:00+00:00",
-   "first": null,
-   "questions": "2026-11-13T12:00:00+00:00",
-   "sme": true,
-   "photo": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_Priory_Academy_%28Lincoln_School_of_Science_and_Technology%29_-_geograph.org.uk_-_6664287.jpg/960px-The_Priory_Academy_%28Lincoln_School_of_Science_and_Technology%29_-_geograph.org.uk_-_6664287.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Priory_Academy_(Lincoln_School_of_Science_and_Technology)_-_geograph.org.uk_-_6664287.jpg",
-    "title": "The Priory Academy, Lincoln",
-    "by": "Oliver Mills",
-    "lic": "CC BY-SA 2.0",
-    "near": false
    }
   },
   {
